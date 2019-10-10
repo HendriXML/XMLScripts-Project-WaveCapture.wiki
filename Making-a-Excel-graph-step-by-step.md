@@ -9,9 +9,6 @@ git clone --recurse-submodules https://github.com/HendriXML/XMLScripts-Project-W
 
 ## Edit config parameters
 Open config tab and change parameters. Set ValidParameters=1. Otherwise the script is halted. 
-***
-![CheckParameters](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/CheckParameters.png)
-***
 This ensures that the parameters are valid. These parameters can be changed in the scriptfile, or loaded from an external ini-file. Check the [executable wiki](https://github.com/HendriXML/XMLScriptInterpreter/wiki) for the command-line options.
 ***
 ![ChangeConfig](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/ChangeConfig.png)
