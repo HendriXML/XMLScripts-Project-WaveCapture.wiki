@@ -29,7 +29,8 @@ I had 2 traces active on CH2 and CH4. The WaveForm.xsd is copied and is used by 
 This gives more control on what to import
 
 ## Create XML mappings
-
+Create mappings by importing the WaveForm.xsd 2x
+Give the mappings a meaningful name.
 ***
 ![XML_mappings](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/XML_mappings.png)
 ***
