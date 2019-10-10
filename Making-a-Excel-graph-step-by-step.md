@@ -10,11 +10,11 @@ git clone --recurse-submodules https://github.com/HendriXML/XMLScripts-Project-W
 ## Edit config parameters
 Open config tab and change parameters. Set ValidParameters=1. Otherwise the script is halted. 
 ***
-![CheckParameters](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/CheckParameters)
+![CheckParameters](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/CheckParameters.png)
 ***
 This ensures that the parameters are valid. These parameters can be changed in the scriptfile, or loaded from an external ini-file. Check the [executable wiki](https://github.com/HendriXML/XMLScriptInterpreter/wiki) for the command-line options.
 ***
-![ChangeConfig](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/ChangeConfig)
+![ChangeConfig](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/ChangeConfig.png)
 ***
 
 ## Execute the script
@@ -34,34 +34,33 @@ This gives more control on what to import
 ## Create XML mappings
 
 ***
-![XML_mappings](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/XML_mappings)
+![XML_mappings](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/XML_mappings.png)
 ***
-![XML_Mappings_Renamed](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/XML_Mappings_Renamed)
+![XML_Mappings_Renamed](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/XML_Mappings_Renamed.png)
 ***
-
-
-
 ## Drag XML mapping to create tables (2x)
-
 ***
-
-
+![CreateTableCH4](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/CreateTableCH4.png)
+***
 ## Rename the data tables
 
 ## Import XML files into each table
-Right click on table, and chose XML import
+Right click on table, and choose XML import
 
 ## Add table descriptions
 
 ## Create scatter diagram
 Place cell cursor outside tables. And push the diagram button.
 
+## Add datasets
+***
+![AddTableCH2ToDiagram](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/AddTableCH2ToDiagram.png)
+***
+![AddTableCH4ToDiagram](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/AddTableCH4ToDiagram.png)
+***
+
 ## Finalize the diagram
 Change CH4 to secondary axis
 Add titles, etc..
-
 ***
-
-***
-
-***
+![FinalizeDiagram](https://github.com/HendriXML/XMLScripts-Project-WaveCapture/wiki/Images/FinalizeDiagram.png)
